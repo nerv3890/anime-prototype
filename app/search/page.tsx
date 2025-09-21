@@ -33,7 +33,7 @@ export default function SearchPage() {
         />
         <button
           onClick={handleSearch}
-          className="rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-500"
+          className="rounded bg-amber-400 px-4 py-2 text-black hover:bg-indigo-500"
         >
           搜尋
         </button>

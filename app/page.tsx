@@ -27,7 +27,7 @@ export default function Home() {
 
   return (
     <div>
-      <h2 className="text-xl font-semibold mb-4">✨ 我的動漫清單</h2>
+      <h2 className="text-xl font-semibold mb-4">✨ＡＩ漫畫推薦</h2>
       <ul className="w-full max-w-md space-y-2 mb-6">
         {anime.map((a) => (
           <li key={a.id} className="rounded bg-white px-4 py-2 shadow">
@@ -44,7 +44,7 @@ export default function Home() {
         />
         <button
           onClick={addAnime}
-          className="rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-500"
+          className="rounded bg-amber-400 px-4 py-2 text-black hover:bg-indigo-500"
         >
           ➕ Add
         </button>
